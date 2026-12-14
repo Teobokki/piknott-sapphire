@@ -1,4 +1,4 @@
-#define MyVer "1.0.0"
+#define MyVer "1.0.1"
 [Setup]
 AppId={{A8F3C291-7B46-4E1D-9C52-2D8E4A6F1B70}
 AppName=PIKNOTT SAPPHIRE

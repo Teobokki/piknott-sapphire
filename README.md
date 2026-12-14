@@ -4,13 +4,12 @@ A fully cel-shaded monster-catching RPG for Windows, the second game in the PIKN
 
 The legendary sapphire dragon **Azurath** sleeps at Azure Summit. Your index is the **SAPPHIRE DOK**.
 
-©2026 EX INC.HYPERION DIGITAL ©2026. Publisher: EX Inc./HYPERION DIGITAL. Version 1.0.0.
+©2026 EX INC.HYPERION DIGITAL ©2026. Publisher: EX Inc./HYPERION DIGITAL. Version 1.0.1.
 
 ## Download
 See [Releases](https://github.com/Teobokki/piknott-sapphire/releases/latest):
-- `PIKNOTT.SAPPHIRE.Setup.1.0.0.exe`: installer (goes to `%LOCALAPPDATA%\Programs\PIKNOTT SAPPHIRE`, with desktop and Start-menu shortcuts)
+- `PIKNOTT.SAPPHIRE.Setup.1.0.1.exe`: installer (goes to `%LOCALAPPDATA%\Programs\PIKNOTT SAPPHIRE`, with desktop and Start-menu shortcuts)
 - `PIKNOTT.SAPPHIRE.Portable.exe`: a single-file portable build that updates itself
-- `PIKNOTT.SAPPHIRE.1.0.0.Windows.x64.zip`: the plain onedir build
 
 Saves go to `%APPDATA%\PIKNOTT SAPPHIRE\save.json`.
 
@@ -24,8 +23,8 @@ Saves go to `%APPDATA%\PIKNOTT SAPPHIRE\save.json`.
 | Pick ball | 1-3 or the mouse wheel |
 | Send out your PIKNOTT (starts a battle) | G |
 | Team / SAPPHIRE DOK / region map | Tab / P / M |
-| Talk to people, or rest and heal at the camp fire | E |
-| Menu | Esc |
+| Talk to people, or rest and heal at the camp fire | F |
+| Menu / pause (press again to resume) | E |
 | Battle: styles | Z Normal, X Strong, C Agile; 1-4 pick a move |
 
 Gamepad (basic): left stick moves, right stick turns the camera, A jumps, LT aims, RB throws, X sends out your PIKNOTT, B crouches.

@@ -2,7 +2,7 @@
 import os, sys, json, time, math, random, threading, tempfile, urllib.request, shutil, traceback
 
 APP_NAME = "PIKNOTT SAPPHIRE"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 REPO = "Teobokki/piknott-sapphire"
 UPDATE_URL = "https://raw.githubusercontent.com/%s/main/latest.json" % REPO
 RELEASES_URL = "https://github.com/%s/releases/latest" % REPO
@@ -314,7 +314,7 @@ class App(ShowBase):
                                          ("Settings", lambda: self.open_settings(None), (0.62, 0.4, 0.95, 1)),
                                          ("Quit to Title", self.quit_to_title, (0.9, 0.3, 0.25, 1)))):
             U.button(o, t, (0, 0.2 - i * 0.16), c, w=0.3, h=0.055, col=col, scale=0.05)
-        self.accept("escape", self.hide_pause)
+        self.accept("e", self.hide_pause)   # E toggles the pause menu; Esc is reserved for the store overlay
 
     def _pause_save(self):
         self.game.save()
@@ -327,7 +327,7 @@ class App(ShowBase):
             self.game.paused = False
             if self.game.mode == "explore" and not self.game.overlay:
                 self.game.capture_mouse(True)
-            self.accept("escape", self.game.on_escape)
+            self.accept("e", self.game.on_pause_key)
 
     # ---------------------------------------------------------------- settings
     def open_settings(self, back):
